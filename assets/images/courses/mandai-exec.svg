@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none">
+  <rect width="640" height="340" fill="#DDECE4"/>
+  <path d="M0 165C140 140 270 145 430 175C540 195 600 185 640 170V240H0V165Z" fill="#7AB3B5" opacity="0.55"/>
+  <path d="M0 198C160 176 340 190 640 205V340H0V198Z" fill="#2E6B52"/>
+  <ellipse cx="410" cy="268" rx="160" ry="38" fill="#469672"/>
+  <line x1="445" y1="138" x2="445" y2="262" stroke="#FAF8F3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M447 140L496 156L447 172V140Z" fill="#C86D51"/>
+  <circle cx="240" cy="272" r="7" fill="#FAF8F3"/>
+  <rect x="24" y="22" width="172" height="34" rx="17" fill="#1E4D3B"/>
+  <text x="110" y="44" text-anchor="middle" fill="#FAF8F3" font-family="sans-serif" font-size="12" font-weight="700">Mandai 9-Hole · SG</text>
+</svg>

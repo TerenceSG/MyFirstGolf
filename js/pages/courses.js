@@ -18,6 +18,14 @@ if (coursesRoot) {
     Batam: "badge--gold"
   };
 
+  function getDomainLabel(url) {
+    try {
+      return new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+      return url;
+    }
+  }
+
   function render() {
     const zh = getLang() === "zh";
     const q = searchQuery.trim().toLowerCase();
@@ -26,6 +34,8 @@ if (coursesRoot) {
       const haystacks = [
         course.name,
         course.nameZh,
+        course.region,
+        course.regionZh,
         course.location,
         course.locationZh,
         course.type,
@@ -43,8 +53,8 @@ if (coursesRoot) {
 
     if (countEl) {
       countEl.textContent = zh
-        ? `当前显示 ${filtered.length} 个场地`
-        : `Showing ${filtered.length} venue${filtered.length === 1 ? "" : "s"}`;
+        ? `当前显示 ${filtered.length} 个球场 / 练习场`
+        : `Showing ${filtered.length} golf course${filtered.length === 1 ? "" : "s"} & range${filtered.length === 1 ? "" : "s"}`;
     }
 
     if (!filtered.length) {
@@ -57,16 +67,26 @@ if (coursesRoot) {
     }
 
     gridEl.innerHTML = filtered
-      .map(
-        (course) => `
+      .map((course) => {
+        const displayName = zh ? course.nameZh : course.name;
+        const linkLabel = course.websiteIsPortal
+          ? zh
+            ? "查看球场信息 ↗"
+            : "Course Info Portal ↗"
+          : zh
+          ? "访问球场官网 ↗"
+          : "Visit Official Website ↗";
+
+        return `
       <article class="course-card">
+        <img class="course-card__img" src="${course.image}" alt="${displayName}" loading="lazy">
         <div class="product-card__meta">
           <span class="badge ${regionBadgeClass[course.region] || ""}">${
           zh ? course.regionZh : course.region
         }</span>
           <span class="tag">${zh ? course.typeZh : course.type}</span>
         </div>
-        <h4>${zh ? course.nameZh : course.name}</h4>
+        <h4>${displayName}</h4>
         <p class="muted"><strong>${zh ? "地点：" : "Area:"}</strong> ${
           zh ? course.locationZh : course.location
         }</p>
@@ -83,9 +103,13 @@ if (coursesRoot) {
           zh ? course.pcNoteZh : course.pcNote
         }</small>
         </div>
+        <div class="course-card__actions">
+          <span class="muted" style="font-size: 0.82rem;">${getDomainLabel(course.website)}</span>
+          <a class="btn btn--primary btn--sm" href="${course.website}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>
+        </div>
       </article>
-    `
-      )
+    `;
+      })
       .join("");
   }
 

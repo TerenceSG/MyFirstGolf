@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none">
+  <rect width="640" height="340" fill="#D4ECF0"/>
+  <!-- Ocean Horizon -->
+  <rect y="145" width="640" height="70" fill="#5CA4B8"/>
+  <path d="M0 195C190 175 430 185 640 202V340H0V195Z" fill="#2E6B52"/>
+  <ellipse cx="420" cy="268" rx="165" ry="36" fill="#469672"/>
+  <!-- Beach Bunker -->
+  <ellipse cx="220" cy="270" rx="68" ry="20" fill="#FAF8F3"/>
+  <!-- Palm -->
+  <path d="M98 205C102 162 108 134 115 104" stroke="#7C5B17" stroke-width="8" stroke-linecap="round"/>
+  <path d="M115 104C84 94 62 102 48 118M115 104C144 94 166 104 180 120M115 104C100 72 80 70 66 80M115 104C132 72 152 72 166 84" stroke="#1E4D3B" stroke-width="6" stroke-linecap="round"/>
+  <line x1="435" y1="158" x2="435" y2="264" stroke="#FAF8F3" stroke-width="3.5"/>
+  <path d="M437 160L482 174L437 188V160Z" fill="#C86D51"/>
+  <rect x="24" y="22" width="218" height="34" rx="17" fill="#C86D51"/>
+  <text x="133" y="44" text-anchor="middle" fill="#FAF8F3" font-family="sans-serif" font-size="12" font-weight="700">Palm Springs Nongsa · Batam</text>
+</svg>

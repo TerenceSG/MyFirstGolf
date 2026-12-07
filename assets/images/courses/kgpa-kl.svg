@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none">
+  <rect width="640" height="340" fill="#DDE8E1"/>
+  <!-- KL Skyline Hint -->
+  <rect x="440" y="96" width="22" height="90" fill="#8FB89D" opacity="0.5"/>
+  <rect x="470" y="74" width="18" height="112" fill="#8FB89D" opacity="0.6"/>
+  <rect x="496" y="106" width="24" height="80" fill="#8FB89D" opacity="0.5"/>
+  <path d="M0 198C190 175 430 184 640 205V340H0V198Z" fill="#1E4D3B"/>
+  <ellipse cx="285" cy="272" rx="185" ry="38" fill="#3B8466"/>
+  <line x1="285" y1="162" x2="285" y2="268" stroke="#FAF8F3" stroke-width="3.5"/>
+  <path d="M287 164L332 178L287 192V164Z" fill="#C86D51"/>
+  <rect x="24" y="22" width="206" height="34" rx="17" fill="#1E4D3B"/>
+  <text x="127" y="44" text-anchor="middle" fill="#FAF8F3" font-family="sans-serif" font-size="12" font-weight="700">KGPA Bukit Kiara · KL</text>
+</svg>

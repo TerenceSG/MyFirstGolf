@@ -1,0 +1,15 @@
+{
+  "name": "MyFirstGolf — Golf for Beginners, Ladies & Juniors",
+  "short_name": "MyFirstGolf",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#1E4D3B",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

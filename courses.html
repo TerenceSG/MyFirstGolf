@@ -14,8 +14,8 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page-title="title.courses">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -24,30 +24,34 @@
         <span>MyFirstGolf</span>
       </a>
       <nav class="nav-desktop" aria-label="Main navigation">
-        <a class="nav-link" href="start-here.html">Start Here</a>
-        <a class="nav-link" href="gear-and-fit.html">Gear &amp; Fit</a>
-        <a class="nav-link" href="juniors-and-parents.html">Juniors</a>
-        <a class="nav-link is-active" href="courses.html">Courses</a>
-        <a class="nav-link" href="fundamentals.html">Swing</a>
-        <a class="nav-link" href="etiquette-rules.html">Etiquette</a>
+        <a class="nav-link" href="start-here.html" data-i18n="nav.start">Start Here</a>
+        <a class="nav-link" href="gear-and-fit.html" data-i18n="nav.gear">Gear &amp; Fit</a>
+        <a class="nav-link" href="juniors-and-parents.html" data-i18n="nav.juniors">Juniors</a>
+        <a class="nav-link is-active" href="courses.html" data-i18n="nav.courses">Courses</a>
+        <a class="nav-link" href="fundamentals.html" data-i18n="nav.swing">Swing</a>
+        <a class="nav-link" href="etiquette-rules.html" data-i18n="nav.etiquette">Etiquette</a>
       </nav>
       <div class="header-actions">
+        <div class="unit-toggle" role="group" aria-label="Language toggle">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+        </div>
         <div class="unit-toggle" role="group" aria-label="Distance units">
           <button type="button" data-unit-btn="meters" aria-pressed="true">m</button>
           <button type="button" data-unit-btn="yards" aria-pressed="false">yds</button>
         </div>
-        <a class="btn btn--secondary btn--sm" href="mailto:myfirstgolf@outlook.com">Email Us</a>
+        <a class="btn btn--secondary btn--sm header-email-btn" href="mailto:myfirstgolf@outlook.com" data-i18n="nav.emailBtn">Email Us</a>
         <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">☰</button>
       </div>
     </div>
     <nav class="nav-mobile" data-nav-mobile aria-label="Mobile navigation">
-      <a class="nav-link" href="start-here.html">Start Here (Range Guide)</a>
-      <a class="nav-link" href="gear-and-fit.html">Gear &amp; Fit Guide</a>
-      <a class="nav-link" href="juniors-and-parents.html">Juniors &amp; Parents</a>
-      <a class="nav-link is-active" href="courses.html">Courses (SG · JB · KL · Batam)</a>
-      <a class="nav-link" href="fundamentals.html">Swing Fundamentals</a>
-      <a class="nav-link" href="etiquette-rules.html">Etiquette &amp; Glossary</a>
-      <a class="nav-link" href="mailto:myfirstgolf@outlook.com">Contact: myfirstgolf@outlook.com</a>
+      <a class="nav-link" href="start-here.html" data-i18n="mnav.start">Start Here (Range Guide)</a>
+      <a class="nav-link" href="gear-and-fit.html" data-i18n="mnav.gear">Gear &amp; Fit Guide</a>
+      <a class="nav-link" href="juniors-and-parents.html" data-i18n="mnav.juniors">Juniors &amp; Parents</a>
+      <a class="nav-link is-active" href="courses.html" data-i18n="mnav.courses">Courses (SG · JB · KL · Batam)</a>
+      <a class="nav-link" href="fundamentals.html" data-i18n="mnav.swing">Swing Fundamentals</a>
+      <a class="nav-link" href="etiquette-rules.html" data-i18n="mnav.etiquette">Etiquette &amp; Glossary</a>
+      <a class="nav-link" href="mailto:myfirstgolf@outlook.com" data-i18n="mnav.contact">Contact: myfirstgolf@outlook.com</a>
     </nav>
   </header>
 
@@ -55,10 +59,10 @@
     <section class="page-hero">
       <div class="container hero-grid">
         <div>
-          <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Courses &amp; Ranges</span></div>
-          <span class="eyebrow">Regional Golf Directory</span>
-          <h1>Popular Public &amp; Beginner Courses: SG, JB, KL &amp; Batam</h1>
-          <p class="lead">Find welcoming driving ranges in Singapore, cross-border weekend favorites in Johor Bahru, value public layouts in Kuala Lumpur, and caddie-assisted resorts in Batam.</p>
+          <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span data-i18n="crs.bc">Courses &amp; Ranges</span></div>
+          <span class="eyebrow" data-i18n="crs.eyebrow">Regional Golf Directory</span>
+          <h1 data-i18n="crs.h1">Popular Public &amp; Beginner Courses: SG, JB, KL &amp; Batam</h1>
+          <p class="lead" data-i18n="crs.lead">Find welcoming driving ranges in Singapore, cross-border weekend favorites in Johor Bahru, value public layouts in Kuala Lumpur, and caddie-assisted resorts in Batam.</p>
         </div>
         <div class="hero-art">
           <img src="assets/images/courses-map.svg" alt="Regional golf hubs linking Kuala Lumpur, Johor Bahru, Singapore, and Batam">
@@ -71,14 +75,14 @@
         <div class="form-grid" style="margin-bottom: 1.25rem; align-items: center;">
           <div>
             <label class="skip-link" for="course-search">Search courses</label>
-            <input id="course-search" class="input" type="search" data-courses-search placeholder="Search by course name, area, night golf, caddie, or 9-hole...">
+            <input id="course-search" class="input" type="search" data-courses-search data-i18n-placeholder="crs.searchPh" placeholder="Search by course name, area, night golf, caddie, or 9-hole...">
           </div>
           <div class="filter-bar" style="margin-bottom: 0;">
-            <button type="button" class="filter-pill is-active" data-region-btn="All">All Regions</button>
-            <button type="button" class="filter-pill" data-region-btn="Singapore">Singapore</button>
-            <button type="button" class="filter-pill" data-region-btn="Johor Bahru">Johor Bahru (JB)</button>
-            <button type="button" class="filter-pill" data-region-btn="Kuala Lumpur">Kuala Lumpur (KL)</button>
-            <button type="button" class="filter-pill" data-region-btn="Batam">Batam (ID)</button>
+            <button type="button" class="filter-pill is-active" data-region-btn="All" data-i18n="crs.regAll">All Regions</button>
+            <button type="button" class="filter-pill" data-region-btn="Singapore" data-i18n="crs.regSG">Singapore</button>
+            <button type="button" class="filter-pill" data-region-btn="Johor Bahru" data-i18n="crs.regJB">Johor Bahru (JB)</button>
+            <button type="button" class="filter-pill" data-region-btn="Kuala Lumpur" data-i18n="crs.regKL">Kuala Lumpur (KL)</button>
+            <button type="button" class="filter-pill" data-region-btn="Batam" data-i18n="crs.regBatam">Batam (ID)</button>
           </div>
         </div>
 
@@ -86,8 +90,8 @@
         <div class="grid grid--2" data-courses-grid></div>
 
         <div class="callout" style="margin-top: 2rem;">
-          <h4>Before You Book Tip</h4>
-          <p class="muted" style="margin: 0;">Public tee-time slots, green fees, and Proficiency Certificate (PC) checks vary by weekday vs weekend and can change seasonally. Always confirm visitor booking policies directly with the golf club or booking partner before travelling. Have a course suggestion? Email <a href="mailto:myfirstgolf@outlook.com">myfirstgolf@outlook.com</a>.</p>
+          <h4 data-i18n="crs.noteH4">Before You Book Tip</h4>
+          <p class="muted" style="margin: 0;" data-i18n="crs.noteP">Public tee-time slots, green fees, and Proficiency Certificate (PC) checks vary by weekday vs weekend and can change seasonally. Always confirm visitor booking policies directly with the golf club before travelling. Have a course suggestion? Email myfirstgolf@outlook.com.</p>
         </div>
       </div>
     </section>
@@ -95,24 +99,24 @@
     <section class="section section--tint">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Smart Travel Tips</span>
-          <h2>First-Timer Logistics Across the Causeway &amp; Straits</h2>
+          <span class="eyebrow" data-i18n="crs.tipsEyebrow">Smart Travel Tips</span>
+          <h2 data-i18n="crs.tipsH2">First-Timer Logistics Across the Causeway &amp; Straits</h2>
         </div>
         <div class="grid grid--3">
           <article class="card">
-            <span class="badge">Singapore → JB</span>
-            <h4>Beat Checkpoint Crowds</h4>
-            <p class="muted">Cross Woodlands or Tuas early (before 6:30 AM) or opt for late-afternoon/night golf at Ponderosa so you aren't rushed for tee-off.</p>
+            <span class="badge" data-i18n="crs.t1b">Singapore → JB</span>
+            <h4 data-i18n="crs.t1h">Beat Checkpoint Crowds</h4>
+            <p class="muted" data-i18n="crs.t1p">Cross Woodlands or Tuas early (before 6:30 AM) or opt for late-afternoon/night golf at Ponderosa so you aren't rushed for tee-off.</p>
           </article>
           <article class="card">
-            <span class="badge badge--accent">Singapore → Batam</span>
-            <h4>Use Caddies to Learn Faster</h4>
-            <p class="muted">Batam resorts include experienced caddies who help track tee shots, recommend clubs, and read putts—making your first 18 holes relaxing.</p>
+            <span class="badge badge--accent" data-i18n="crs.t2b">Singapore → Batam</span>
+            <h4 data-i18n="crs.t2h">Use Caddies to Learn Faster</h4>
+            <p class="muted" data-i18n="crs.t2p">Batam resorts include experienced caddies who help track tee shots, recommend clubs, and read putts—making your first 18 holes relaxing.</p>
           </article>
           <article class="card">
-            <span class="badge badge--gold">KL &amp; Klang Valley</span>
-            <h4>Start with Off-Peak Weekdays</h4>
-            <p class="muted">Courses like Kinrara and KGPA offer calmer weekday mornings where lady beginners and juniors can practice without pressure from fast groups behind.</p>
+            <span class="badge badge--gold" data-i18n="crs.t3b">KL &amp; Klang Valley</span>
+            <h4 data-i18n="crs.t3h">Start with Off-Peak Weekdays</h4>
+            <p class="muted" data-i18n="crs.t3p">Courses like Kinrara and KGPA offer calmer weekday mornings where lady beginners and juniors can practice without pressure from fast groups behind.</p>
           </article>
         </div>
       </div>
@@ -124,35 +128,35 @@
       <div class="footer-grid">
         <div>
           <div class="footer-title">MyFirstGolf</div>
-          <p style="font-size: 0.92rem;">Friendly golf education and starter fitting guidance for beginners, lady golfers, and juniors across Singapore &amp; Malaysia.</p>
+          <p style="font-size: 0.92rem;" data-i18n="footer.desc">Friendly golf education and starter fitting guidance for beginners, lady golfers, and juniors across Singapore &amp; Malaysia.</p>
         </div>
         <div>
-          <div class="footer-title">Learn</div>
+          <div class="footer-title" data-i18n="footer.learn">Learn</div>
           <ul class="footer-list">
-            <li><a href="start-here.html">First Range Day &amp; 4-Week Plan</a></li>
-            <li><a href="fundamentals.html">Swing, Short Game &amp; Warm-Up</a></li>
-            <li><a href="etiquette-rules.html">Etiquette, PC &amp; Glossary</a></li>
+            <li><a href="start-here.html" data-i18n="footer.learn1">First Range Day &amp; 4-Week Plan</a></li>
+            <li><a href="fundamentals.html" data-i18n="footer.learn2">Swing, Short Game &amp; Warm-Up</a></li>
+            <li><a href="etiquette-rules.html" data-i18n="footer.learn3">Etiquette, PC &amp; Glossary</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-title">Gear &amp; Sizing</div>
+          <div class="footer-title" data-i18n="footer.gear">Gear &amp; Sizing</div>
           <ul class="footer-list">
-            <li><a href="gear-and-fit.html">Lady &amp; Adult Fit Guide</a></li>
-            <li><a href="gear-and-fit.html#club-explorer">Club &amp; Distance Explorer</a></li>
-            <li><a href="juniors-and-parents.html">Junior Height Calculator</a></li>
+            <li><a href="gear-and-fit.html" data-i18n="footer.gear1">Lady &amp; Adult Fit Guide</a></li>
+            <li><a href="gear-and-fit.html#club-explorer" data-i18n="footer.gear2">Club &amp; Distance Explorer</a></li>
+            <li><a href="juniors-and-parents.html" data-i18n="footer.gear3">Junior Height Calculator</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-title">Play &amp; Contact</div>
+          <div class="footer-title" data-i18n="footer.play">Play &amp; Contact</div>
           <ul class="footer-list">
-            <li><a href="courses.html">Courses: SG · JB · KL · Batam</a></li>
+            <li><a href="courses.html" data-i18n="footer.play1">Courses: SG · JB · KL · Batam</a></li>
             <li><a href="mailto:myfirstgolf@outlook.com">myfirstgolf@outlook.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 MyFirstGolf (myfirstgolf.com). Built for new golfers in Singapore &amp; Malaysia.</span>
-        <span>Hosted via GitHub Pages (TerenceSG)</span>
+        <span data-i18n="footer.copy">© 2026 MyFirstGolf (myfirstgolf.com). Built for new golfers in Singapore &amp; Malaysia.</span>
+        <span data-i18n="footer.host">Hosted via GitHub Pages (TerenceSG)</span>
       </div>
     </div>
   </footer>

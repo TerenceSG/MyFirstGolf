@@ -14,8 +14,8 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page-title="title.start">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -24,59 +24,63 @@
         <span>MyFirstGolf</span>
       </a>
       <nav class="nav-desktop" aria-label="Main navigation">
-        <a class="nav-link is-active" href="start-here.html">Start Here</a>
-        <a class="nav-link" href="gear-and-fit.html">Gear &amp; Fit</a>
-        <a class="nav-link" href="juniors-and-parents.html">Juniors</a>
-        <a class="nav-link" href="courses.html">Courses</a>
-        <a class="nav-link" href="fundamentals.html">Swing</a>
-        <a class="nav-link" href="etiquette-rules.html">Etiquette</a>
+        <a class="nav-link is-active" href="start-here.html" data-i18n="nav.start">Start Here</a>
+        <a class="nav-link" href="gear-and-fit.html" data-i18n="nav.gear">Gear &amp; Fit</a>
+        <a class="nav-link" href="juniors-and-parents.html" data-i18n="nav.juniors">Juniors</a>
+        <a class="nav-link" href="courses.html" data-i18n="nav.courses">Courses</a>
+        <a class="nav-link" href="fundamentals.html" data-i18n="nav.swing">Swing</a>
+        <a class="nav-link" href="etiquette-rules.html" data-i18n="nav.etiquette">Etiquette</a>
       </nav>
       <div class="header-actions">
+        <div class="unit-toggle" role="group" aria-label="Language toggle">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+        </div>
         <div class="unit-toggle" role="group" aria-label="Distance units">
           <button type="button" data-unit-btn="meters" aria-pressed="true">m</button>
           <button type="button" data-unit-btn="yards" aria-pressed="false">yds</button>
         </div>
-        <a class="btn btn--secondary btn--sm" href="mailto:myfirstgolf@outlook.com">Email Us</a>
+        <a class="btn btn--secondary btn--sm header-email-btn" href="mailto:myfirstgolf@outlook.com" data-i18n="nav.emailBtn">Email Us</a>
         <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">☰</button>
       </div>
     </div>
     <nav class="nav-mobile" data-nav-mobile aria-label="Mobile navigation">
-      <a class="nav-link is-active" href="start-here.html">Start Here (Range Guide)</a>
-      <a class="nav-link" href="gear-and-fit.html">Gear &amp; Fit Guide</a>
-      <a class="nav-link" href="juniors-and-parents.html">Juniors &amp; Parents</a>
-      <a class="nav-link" href="courses.html">Courses (SG · JB · KL · Batam)</a>
-      <a class="nav-link" href="fundamentals.html">Swing Fundamentals</a>
-      <a class="nav-link" href="etiquette-rules.html">Etiquette &amp; Glossary</a>
-      <a class="nav-link" href="mailto:myfirstgolf@outlook.com">Contact: myfirstgolf@outlook.com</a>
+      <a class="nav-link is-active" href="start-here.html" data-i18n="mnav.start">Start Here (Range Guide)</a>
+      <a class="nav-link" href="gear-and-fit.html" data-i18n="mnav.gear">Gear &amp; Fit Guide</a>
+      <a class="nav-link" href="juniors-and-parents.html" data-i18n="mnav.juniors">Juniors &amp; Parents</a>
+      <a class="nav-link" href="courses.html" data-i18n="mnav.courses">Courses (SG · JB · KL · Batam)</a>
+      <a class="nav-link" href="fundamentals.html" data-i18n="mnav.swing">Swing Fundamentals</a>
+      <a class="nav-link" href="etiquette-rules.html" data-i18n="mnav.etiquette">Etiquette &amp; Glossary</a>
+      <a class="nav-link" href="mailto:myfirstgolf@outlook.com" data-i18n="mnav.contact">Contact: myfirstgolf@outlook.com</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Start Here</span></div>
-        <span class="eyebrow">Step 1 · Zero-Stress Entry</span>
-        <h1>Your First Day at a Singapore or Malaysia Driving Range</h1>
-        <p class="lead">Walking into a driving range for the first time feels unfamiliar—until you know the exact 10-minute routine. Here is how to prepare, stay cool in tropical weather, and enjoy every swing.</p>
+        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span data-i18n="start.bc">Start Here</span></div>
+        <span class="eyebrow" data-i18n="start.eyebrow">Step 1 · Zero-Stress Entry</span>
+        <h1 data-i18n="start.h1">Your First Day at a Singapore or Malaysia Driving Range</h1>
+        <p class="lead" data-i18n="start.lead">Walking into a driving range for the first time feels unfamiliar—until you know the exact 10-minute routine. Here is how to prepare, stay cool in tropical weather, and enjoy every swing.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container grid grid--3">
         <article class="card">
-          <span class="badge">Before You Go</span>
-          <h4>What to Wear at the Range</h4>
-          <p class="muted">Driving ranges in SG &amp; MY are much more relaxed than private courses. Breathable athletic tops, golf skorts/shorts, and cushioned sneakers are completely fine—no golf shoes required on day one.</p>
+          <span class="badge" data-i18n="start.c1b">Before You Go</span>
+          <h4 data-i18n="start.c1h">What to Wear at the Range</h4>
+          <p class="muted" data-i18n="start.c1p">Driving ranges in SG &amp; MY are much more relaxed than private courses. Breathable athletic tops, golf skorts/shorts, and cushioned sneakers are completely fine—no golf shoes required on day one.</p>
         </article>
         <article class="card">
-          <span class="badge badge--accent">Tropical Timing</span>
-          <h4>Beat the Midday Heat</h4>
-          <p class="muted">Book early mornings (7:00–9:30 AM) or floodlit evening bays (after 7:00 PM). Indoor golf simulators are also a comfortable air-conditioned way to try your first swings.</p>
+          <span class="badge badge--accent" data-i18n="start.c2b">Tropical Timing</span>
+          <h4 data-i18n="start.c2h">Beat the Midday Heat</h4>
+          <p class="muted" data-i18n="start.c2p">Book early mornings (7:00–9:30 AM) or floodlit evening bays (after 7:00 PM). Indoor golf simulators are also a comfortable air-conditioned way to try your first swings.</p>
         </article>
         <article class="card">
-          <span class="badge badge--gold">First Counter Visit</span>
-          <h4>Rent One 7-Iron &amp; 50 Balls</h4>
-          <p class="muted">Ask at the counter for a range card/tokens (50–70 balls is plenty!) and rent a single Ladies or Regular 7-iron. Avoid buying 200 balls—tired hands lead to sore wrists and rushed swings.</p>
+          <span class="badge badge--gold" data-i18n="start.c3b">First Counter Visit</span>
+          <h4 data-i18n="start.c3h">Rent One 7-Iron &amp; 50 Balls</h4>
+          <p class="muted" data-i18n="start.c3p">Ask at the counter for a range card/tokens (50–70 balls is plenty!) and rent a single Ladies or Regular 7-iron. Avoid buying 200 balls—tired hands lead to sore wrists and rushed swings.</p>
         </article>
       </div>
     </section>
@@ -84,41 +88,41 @@
     <section class="section section--tint" id="checklist">
       <div class="container grid grid--2" style="align-items: start;">
         <div data-range-checklist>
-          <span class="eyebrow">Interactive Tool</span>
-          <h2>First Range Session Checklist</h2>
-          <p class="muted">Tick items off as you pack—your progress stays saved on this device, or print it out.</p>
+          <span class="eyebrow" data-i18n="start.chkEyebrow">Interactive Tool</span>
+          <h2 data-i18n="start.chkH2">First Range Session Checklist</h2>
+          <p class="muted" data-i18n="start.chkLead">Tick items off as you pack—your progress stays saved on this device, or print it out.</p>
           <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-weight: 700; font-size: 0.92rem;">
             <span data-progress-text>0 of 7 ready (0%)</span>
             <div class="btn-group no-print">
-              <button type="button" class="btn btn--secondary btn--sm" data-checklist-print>Print Checklist</button>
-              <button type="button" class="btn btn--secondary btn--sm" data-checklist-reset>Reset</button>
+              <button type="button" class="btn btn--secondary btn--sm" data-checklist-print data-i18n="start.chkPrint">Print Checklist</button>
+              <button type="button" class="btn btn--secondary btn--sm" data-checklist-reset data-i18n="start.chkReset">Reset</button>
             </div>
           </div>
           <div class="progress-track"><div class="progress-fill" data-progress-fill></div></div>
 
           <ul class="checklist">
-            <li class="checklist-item"><input id="chk-shoes" type="checkbox"><label for="chk-shoes"><span>Comfortable sneakers or spikeless golf shoes (no heels or flip-flops)</span></label></li>
-            <li class="checklist-item"><input id="chk-wear" type="checkbox"><label for="chk-wear"><span>Light moisture-wicking top + shorts, trousers, or golf skort</span></label></li>
-            <li class="checklist-item"><input id="chk-sun" type="checkbox"><label for="chk-sun"><span>Sunscreen, cap/visor, and UV arm sleeves for open-air bays</span></label></li>
-            <li class="checklist-item"><input id="chk-water" type="checkbox"><label for="chk-water"><span>750 ml insulated water bottle &amp; small sweat towel</span></label></li>
-            <li class="checklist-item"><input id="chk-glove" type="checkbox"><label for="chk-glove"><span>1 breathable all-weather golf glove (worn on your left hand if right-handed)</span></label></li>
-            <li class="checklist-item"><input id="chk-club" type="checkbox"><label for="chk-club"><span>1–2 beginner clubs (7-Iron + Hybrid, or rent one at the range counter)</span></label></li>
-            <li class="checklist-item"><input id="chk-target" type="checkbox"><label for="chk-target"><span>Pick a specific target flag before hitting—focus on smooth tempo, not power</span></label></li>
+            <li class="checklist-item"><input id="chk-shoes" type="checkbox"><label for="chk-shoes"><span data-i18n="start.chk1">Comfortable sneakers or spikeless golf shoes (no heels or flip-flops)</span></label></li>
+            <li class="checklist-item"><input id="chk-wear" type="checkbox"><label for="chk-wear"><span data-i18n="start.chk2">Light moisture-wicking top + shorts, trousers, or golf skort</span></label></li>
+            <li class="checklist-item"><input id="chk-sun" type="checkbox"><label for="chk-sun"><span data-i18n="start.chk3">Sunscreen, cap/visor, and UV arm sleeves for open-air bays</span></label></li>
+            <li class="checklist-item"><input id="chk-water" type="checkbox"><label for="chk-water"><span data-i18n="start.chk4">750 ml insulated water bottle &amp; small sweat towel</span></label></li>
+            <li class="checklist-item"><input id="chk-glove" type="checkbox"><label for="chk-glove"><span data-i18n="start.chk5">1 breathable all-weather golf glove (worn on your left hand if right-handed)</span></label></li>
+            <li class="checklist-item"><input id="chk-club" type="checkbox"><label for="chk-club"><span data-i18n="start.chk6">1–2 beginner clubs (7-Iron + Hybrid, or rent one at the range counter)</span></label></li>
+            <li class="checklist-item"><input id="chk-target" type="checkbox"><label for="chk-target"><span data-i18n="start.chk7">Pick a specific target flag before hitting—focus on smooth tempo, not power</span></label></li>
           </ul>
         </div>
 
         <div class="grid" style="gap: 1.25rem;">
           <div class="callout callout--warm">
-            <h4>Why Humid Weather Needs an All-Weather Glove</h4>
-            <p class="muted">In Singapore and Malaysia humidity, sweaty palms cause beginners to grip too tightly—killing swing speed and causing blisters. An affordable synthetic all-weather glove keeps your grip relaxed and secure.</p>
-            <a class="btn btn--accent btn--sm" href="gear-and-fit.html">See Gear &amp; Fit Tips</a>
+            <h4 data-i18n="start.tip1h">Why Humid Weather Needs an All-Weather Glove</h4>
+            <p class="muted" data-i18n="start.tip1p">In Singapore and Malaysia humidity, sweaty palms cause beginners to grip too tightly—killing swing speed and causing blisters. An affordable synthetic all-weather glove keeps your grip relaxed and secure.</p>
+            <a class="btn btn--accent btn--sm" href="gear-and-fit.html" data-i18n="start.tip1btn">See Gear &amp; Fit Tips</a>
           </div>
           <div class="callout">
-            <h4>Have Questions Before Your First Session?</h4>
-            <p class="muted">Not sure which range near you is best, or what club length fits your height? Check our regional directory or email us anytime.</p>
+            <h4 data-i18n="start.tip2h">Have Questions Before Your First Session?</h4>
+            <p class="muted" data-i18n="start.tip2p">Not sure which range near you is best, or what club length fits your height? Check our regional directory or email us anytime.</p>
             <div class="btn-group">
-              <a class="btn btn--primary btn--sm" href="courses.html">Find a Driving Range</a>
-              <a class="btn btn--secondary btn--sm" href="mailto:myfirstgolf@outlook.com">Email myfirstgolf@outlook.com</a>
+              <a class="btn btn--primary btn--sm" href="courses.html" data-i18n="start.tip2btn1">Find a Driving Range</a>
+              <a class="btn btn--secondary btn--sm" href="mailto:myfirstgolf@outlook.com" data-i18n="start.tip2btn2">Email myfirstgolf@outlook.com</a>
             </div>
           </div>
         </div>
@@ -128,15 +132,15 @@
     <section class="section" id="practice-plan">
       <div class="container" data-practice-plan>
         <div class="section-header">
-          <span class="eyebrow">Structured Progress</span>
-          <h2>Your 4-Week Beginner Practice Plan</h2>
-          <p class="lead">Follow one focus per week—just 1 to 2 range sessions a week is enough to build confident contact.</p>
+          <span class="eyebrow" data-i18n="start.planEyebrow">Structured Progress</span>
+          <h2 data-i18n="start.planH2">Your 4-Week Beginner Practice Plan</h2>
+          <p class="lead" data-i18n="start.planLead">Follow one focus per week—just 1 to 2 range sessions a week is enough to build confident contact.</p>
         </div>
         <div class="filter-bar" role="tablist" aria-label="4-Week Practice Plan">
-          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-week-btn="1">Week 1 · Grip &amp; Half-Swing</button>
-          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-week-btn="2">Week 2 · Irons &amp; Hybrid</button>
-          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-week-btn="3">Week 3 · Chipping &amp; Putting</button>
-          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-week-btn="4">Week 4 · Driver &amp; 9-Hole Prep</button>
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-week-btn="1" data-i18n="start.w1">Week 1 · Grip &amp; Half-Swing</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-week-btn="2" data-i18n="start.w2">Week 2 · Irons &amp; Hybrid</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-week-btn="3" data-i18n="start.w3">Week 3 · Chipping &amp; Putting</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-week-btn="4" data-i18n="start.w4">Week 4 · Driver &amp; 9-Hole Prep</button>
         </div>
         <div class="card" data-week-panel></div>
       </div>
@@ -146,11 +150,11 @@
       <div class="container">
         <div class="next-step-bar">
           <div>
-            <span class="eyebrow">Next Step</span>
-            <h3 style="margin-bottom: 0.25rem;">Understand Club Fit &amp; Real Beginner Distances</h3>
-            <p class="muted" style="margin: 0;">See why Ladies L-flex shafts, grip sizing, and 6-club half-sets make golf easier.</p>
+            <span class="eyebrow" data-i18n="start.nextEyebrow">Next Step</span>
+            <h3 style="margin-bottom: 0.25rem;" data-i18n="start.nextH3">Understand Club Fit &amp; Real Beginner Distances</h3>
+            <p class="muted" style="margin: 0;" data-i18n="start.nextP">See why Ladies L-flex shafts, grip sizing, and 6-club half-sets make golf easier.</p>
           </div>
-          <a class="btn btn--primary" href="gear-and-fit.html">Go to Gear &amp; Fit Guide →</a>
+          <a class="btn btn--primary" href="gear-and-fit.html" data-i18n="start.nextBtn">Go to Gear &amp; Fit Guide →</a>
         </div>
       </div>
     </section>
@@ -161,35 +165,35 @@
       <div class="footer-grid">
         <div>
           <div class="footer-title">MyFirstGolf</div>
-          <p style="font-size: 0.92rem;">Friendly golf education and starter fitting guidance for beginners, lady golfers, and juniors across Singapore &amp; Malaysia.</p>
+          <p style="font-size: 0.92rem;" data-i18n="footer.desc">Friendly golf education and starter fitting guidance for beginners, lady golfers, and juniors across Singapore &amp; Malaysia.</p>
         </div>
         <div>
-          <div class="footer-title">Learn</div>
+          <div class="footer-title" data-i18n="footer.learn">Learn</div>
           <ul class="footer-list">
-            <li><a href="start-here.html">First Range Day &amp; 4-Week Plan</a></li>
-            <li><a href="fundamentals.html">Swing, Short Game &amp; Warm-Up</a></li>
-            <li><a href="etiquette-rules.html">Etiquette, PC &amp; Glossary</a></li>
+            <li><a href="start-here.html" data-i18n="footer.learn1">First Range Day &amp; 4-Week Plan</a></li>
+            <li><a href="fundamentals.html" data-i18n="footer.learn2">Swing, Short Game &amp; Warm-Up</a></li>
+            <li><a href="etiquette-rules.html" data-i18n="footer.learn3">Etiquette, PC &amp; Glossary</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-title">Gear &amp; Sizing</div>
+          <div class="footer-title" data-i18n="footer.gear">Gear &amp; Sizing</div>
           <ul class="footer-list">
-            <li><a href="gear-and-fit.html">Lady &amp; Adult Fit Guide</a></li>
-            <li><a href="gear-and-fit.html#club-explorer">Club &amp; Distance Explorer</a></li>
-            <li><a href="juniors-and-parents.html">Junior Height Calculator</a></li>
+            <li><a href="gear-and-fit.html" data-i18n="footer.gear1">Lady &amp; Adult Fit Guide</a></li>
+            <li><a href="gear-and-fit.html#club-explorer" data-i18n="footer.gear2">Club &amp; Distance Explorer</a></li>
+            <li><a href="juniors-and-parents.html" data-i18n="footer.gear3">Junior Height Calculator</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-title">Play &amp; Contact</div>
+          <div class="footer-title" data-i18n="footer.play">Play &amp; Contact</div>
           <ul class="footer-list">
-            <li><a href="courses.html">Courses: SG · JB · KL · Batam</a></li>
+            <li><a href="courses.html" data-i18n="footer.play1">Courses: SG · JB · KL · Batam</a></li>
             <li><a href="mailto:myfirstgolf@outlook.com">myfirstgolf@outlook.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 MyFirstGolf (myfirstgolf.com). Built for new golfers in Singapore &amp; Malaysia.</span>
-        <span>Hosted via GitHub Pages (TerenceSG)</span>
+        <span data-i18n="footer.copy">© 2026 MyFirstGolf (myfirstgolf.com). Built for new golfers in Singapore &amp; Malaysia.</span>
+        <span data-i18n="footer.host">Hosted via GitHub Pages (TerenceSG)</span>
       </div>
     </div>
   </footer>

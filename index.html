@@ -29,8 +29,8 @@
   }
   </script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page-title="title.home">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -39,30 +39,34 @@
         <span>MyFirstGolf</span>
       </a>
       <nav class="nav-desktop" aria-label="Main navigation">
-        <a class="nav-link" href="start-here.html">Start Here</a>
-        <a class="nav-link" href="gear-and-fit.html">Gear &amp; Fit</a>
-        <a class="nav-link" href="juniors-and-parents.html">Juniors</a>
-        <a class="nav-link" href="courses.html">Courses</a>
-        <a class="nav-link" href="fundamentals.html">Swing</a>
-        <a class="nav-link" href="etiquette-rules.html">Etiquette</a>
+        <a class="nav-link" href="start-here.html" data-i18n="nav.start">Start Here</a>
+        <a class="nav-link" href="gear-and-fit.html" data-i18n="nav.gear">Gear &amp; Fit</a>
+        <a class="nav-link" href="juniors-and-parents.html" data-i18n="nav.juniors">Juniors</a>
+        <a class="nav-link" href="courses.html" data-i18n="nav.courses">Courses</a>
+        <a class="nav-link" href="fundamentals.html" data-i18n="nav.swing">Swing</a>
+        <a class="nav-link" href="etiquette-rules.html" data-i18n="nav.etiquette">Etiquette</a>
       </nav>
       <div class="header-actions">
+        <div class="unit-toggle" role="group" aria-label="Language toggle">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+        </div>
         <div class="unit-toggle" role="group" aria-label="Distance units">
           <button type="button" data-unit-btn="meters" aria-pressed="true">m</button>
           <button type="button" data-unit-btn="yards" aria-pressed="false">yds</button>
         </div>
-        <a class="btn btn--secondary btn--sm" href="mailto:myfirstgolf@outlook.com">Email Us</a>
+        <a class="btn btn--secondary btn--sm header-email-btn" href="mailto:myfirstgolf@outlook.com" data-i18n="nav.emailBtn">Email Us</a>
         <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">☰</button>
       </div>
     </div>
     <nav class="nav-mobile" data-nav-mobile aria-label="Mobile navigation">
-      <a class="nav-link" href="start-here.html">Start Here (Range Guide)</a>
-      <a class="nav-link" href="gear-and-fit.html">Gear &amp; Fit Guide</a>
-      <a class="nav-link" href="juniors-and-parents.html">Juniors &amp; Parents</a>
-      <a class="nav-link" href="courses.html">Courses (SG · JB · KL · Batam)</a>
-      <a class="nav-link" href="fundamentals.html">Swing Fundamentals</a>
-      <a class="nav-link" href="etiquette-rules.html">Etiquette &amp; Glossary</a>
-      <a class="nav-link" href="mailto:myfirstgolf@outlook.com">Contact: myfirstgolf@outlook.com</a>
+      <a class="nav-link" href="start-here.html" data-i18n="mnav.start">Start Here (Range Guide)</a>
+      <a class="nav-link" href="gear-and-fit.html" data-i18n="mnav.gear">Gear &amp; Fit Guide</a>
+      <a class="nav-link" href="juniors-and-parents.html" data-i18n="mnav.juniors">Juniors &amp; Parents</a>
+      <a class="nav-link" href="courses.html" data-i18n="mnav.courses">Courses (SG · JB · KL · Batam)</a>
+      <a class="nav-link" href="fundamentals.html" data-i18n="mnav.swing">Swing Fundamentals</a>
+      <a class="nav-link" href="etiquette-rules.html" data-i18n="mnav.etiquette">Etiquette &amp; Glossary</a>
+      <a class="nav-link" href="mailto:myfirstgolf@outlook.com" data-i18n="mnav.contact">Contact: myfirstgolf@outlook.com</a>
     </nav>
   </header>
 
@@ -70,28 +74,28 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Singapore &amp; Malaysia Beginner Golf Hub</span>
-          <h1>Your Fairway Starts Here—Without the Intimidation.</h1>
-          <p class="lead">
-            Designed for <strong>adult beginners</strong>, <strong>lady golfers</strong>, and <strong>parents buying junior gear</strong>. Learn what to wear, choose properly fitted starter clubs, and find welcoming public courses across Singapore, JB, KL, and Batam.
+          <span class="eyebrow" data-i18n="home.eyebrow">Singapore &amp; Malaysia Beginner Golf Hub</span>
+          <h1 data-i18n="home.h1">Your Fairway Starts Here—Without the Intimidation.</h1>
+          <p class="lead" data-i18n="home.lead">
+            Designed for adult beginners, lady golfers, and parents buying junior gear. Learn what to wear, choose properly fitted starter clubs, and find welcoming public courses across Singapore, JB, KL, and Batam.
           </p>
           <div class="btn-group" style="margin-top: 1.5rem;">
-            <a class="btn btn--primary" href="#kit-finder">Find Your Starter Setup</a>
-            <a class="btn btn--secondary" href="start-here.html">First Range Day Guide</a>
-            <a class="btn btn--accent" href="courses.html">Explore Public Courses</a>
+            <a class="btn btn--primary" href="#kit-finder" data-i18n="home.cta1">Find Your Starter Setup</a>
+            <a class="btn btn--secondary" href="start-here.html" data-i18n="home.cta2">First Range Day Guide</a>
+            <a class="btn btn--accent" href="courses.html" data-i18n="home.cta3">Explore Public Courses</a>
           </div>
           <div class="hero-stats">
             <div class="hero-stat">
-              <strong>3 Pathways</strong>
-              <span>Ladies · Adults · Juniors</span>
+              <strong data-i18n="home.stat1t">3 Pathways</strong>
+              <span data-i18n="home.stat1d">Ladies · Adults · Juniors</span>
             </div>
             <div class="hero-stat">
-              <strong>16+ Venues</strong>
-              <span>SG · JB · KL · Batam</span>
+              <strong data-i18n="home.stat2t">16+ Venues</strong>
+              <span data-i18n="home.stat2d">SG · JB · KL · Batam</span>
             </div>
             <div class="hero-stat">
-              <strong>Meters &amp; Yards</strong>
-              <span>Instant SG/MY toggle</span>
+              <strong data-i18n="home.stat3t">Meters &amp; Yards</strong>
+              <span data-i18n="home.stat3d">Instant SG/MY toggle</span>
             </div>
           </div>
         </div>
@@ -104,38 +108,38 @@
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Choose Your Path</span>
-          <h2>Who Are You Learning For?</h2>
-          <p class="lead">Whether you have never held a club or you are sizing starter clubs for your child, pick the pathway built for your exact starting point.</p>
+          <span class="eyebrow" data-i18n="home.pathEyebrow">Choose Your Path</span>
+          <h2 data-i18n="home.pathH2">Who Are You Learning For?</h2>
+          <p class="lead" data-i18n="home.pathLead">Whether you have never held a club or you are sizing starter clubs for your child, pick the pathway built for your exact starting point.</p>
         </div>
         <div class="grid grid--3">
           <article class="card card--interactive">
-            <span class="badge badge--accent">Lady Golfers</span>
-            <h3>Lightweight Fit &amp; Confidence</h3>
-            <p class="muted">Why Ladies (L-flex) graphite shafts, higher driver loft, and sun-smart apparel make learning effortless in humid weather.</p>
+            <span class="badge badge--accent" data-i18n="home.ladyTag">Lady Golfers</span>
+            <h3 data-i18n="home.ladyH3">Lightweight Fit &amp; Confidence</h3>
+            <p class="muted" data-i18n="home.ladyDesc">Why Ladies (L-flex) graphite shafts, higher driver loft, and sun-smart apparel make learning effortless in humid weather.</p>
             <div class="card__footer btn-group">
-              <a class="btn btn--primary btn--sm" href="gear-and-fit.html">Lady Fit Guide</a>
-              <a class="btn btn--secondary btn--sm" href="start-here.html">Range Guide</a>
+              <a class="btn btn--primary btn--sm" href="gear-and-fit.html" data-i18n="home.ladyBtn1">Lady Fit Guide</a>
+              <a class="btn btn--secondary btn--sm" href="start-here.html" data-i18n="home.ladyBtn2">Range Guide</a>
             </div>
           </article>
 
           <article class="card card--interactive">
-            <span class="badge">Adult Beginners</span>
-            <h3>Range Day to First 9 Holes</h3>
-            <p class="muted">Step-by-step guide to Singapore &amp; Malaysia driving ranges, 4-week drills, and earning your Proficiency Certificate (PC).</p>
+            <span class="badge" data-i18n="home.adultTag">Adult Beginners</span>
+            <h3 data-i18n="home.adultH3">Range Day to First 9 Holes</h3>
+            <p class="muted" data-i18n="home.adultDesc">Step-by-step guide to Singapore &amp; Malaysia driving ranges, 4-week drills, and earning your Proficiency Certificate (PC).</p>
             <div class="card__footer btn-group">
-              <a class="btn btn--primary btn--sm" href="start-here.html">Start Here</a>
-              <a class="btn btn--secondary btn--sm" href="courses.html">Public Courses</a>
+              <a class="btn btn--primary btn--sm" href="start-here.html" data-i18n="home.adultBtn1">Start Here</a>
+              <a class="btn btn--secondary btn--sm" href="courses.html" data-i18n="home.adultBtn2">Public Courses</a>
             </div>
           </article>
 
           <article class="card card--interactive">
-            <span class="badge badge--gold">Juniors &amp; Parents</span>
-            <h3>Height-Matched Kids Clubs</h3>
-            <p class="muted">Calculate the exact junior club tier by height (100–150+ cm), learn range safety, and skip heavy cut-down adult clubs.</p>
+            <span class="badge badge--gold" data-i18n="home.junTag">Juniors &amp; Parents</span>
+            <h3 data-i18n="home.junH3">Height-Matched Kids Clubs</h3>
+            <p class="muted" data-i18n="home.junDesc">Calculate the exact junior club tier by height (100–150+ cm), learn range safety, and skip heavy cut-down adult clubs.</p>
             <div class="card__footer btn-group">
-              <a class="btn btn--primary btn--sm" href="juniors-and-parents.html">Size Calculator</a>
-              <a class="btn btn--secondary btn--sm" href="courses.html">Family Courses</a>
+              <a class="btn btn--primary btn--sm" href="juniors-and-parents.html" data-i18n="home.junBtn1">Size Calculator</a>
+              <a class="btn btn--secondary btn--sm" href="courses.html" data-i18n="home.junBtn2">Family Courses</a>
             </div>
           </article>
         </div>
@@ -145,49 +149,49 @@
     <section class="section section--tint" id="kit-finder">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Interactive Recommender</span>
-          <h2>Find Your Ideal First Golf Setup in 10 Seconds</h2>
-          <p class="lead">Avoid overbuying a 14-club tour bag. Pick who is playing, height range, and goal to see the smartest starter club setup.</p>
+          <span class="eyebrow" data-i18n="home.finderEyebrow">Interactive Recommender</span>
+          <h2 data-i18n="home.finderH2">Find Your Ideal First Golf Setup in 10 Seconds</h2>
+          <p class="lead" data-i18n="home.finderLead">Avoid overbuying a 14-club tour bag. Pick who is playing, height range, and goal to see the smartest starter club setup.</p>
         </div>
 
         <div class="kit-finder" data-kit-finder>
           <div class="kit-finder__grid">
             <div>
               <div class="finder-step">
-                <span class="finder-label">1. Who is playing?</span>
+                <span class="finder-label" data-i18n="home.fStep1">1. Who is playing?</span>
                 <div class="choice-row" data-choice-group="player">
-                  <button type="button" class="choice-btn is-active" data-choice-val="lady">Lady Golfer</button>
-                  <button type="button" class="choice-btn" data-choice-val="adult">Adult Beginner</button>
-                  <button type="button" class="choice-btn" data-choice-val="junior">Junior (Ages 4–12)</button>
+                  <button type="button" class="choice-btn is-active" data-choice-val="lady" data-i18n="home.fPlayerLady">Lady Golfer</button>
+                  <button type="button" class="choice-btn" data-choice-val="adult" data-i18n="home.fPlayerAdult">Adult Beginner</button>
+                  <button type="button" class="choice-btn" data-choice-val="junior" data-i18n="home.fPlayerJunior">Junior (Ages 4–12)</button>
                 </div>
               </div>
 
               <div class="finder-step">
-                <span class="finder-label">2. Golfer Height Range</span>
+                <span class="finder-label" data-i18n="home.fStep2">2. Golfer Height Range</span>
                 <div class="choice-row" data-choice-group="height">
-                  <button type="button" class="choice-btn" data-choice-val="petite">Petite / Small (100–157 cm)</button>
-                  <button type="button" class="choice-btn is-active" data-choice-val="standard">Standard (158–172 cm)</button>
-                  <button type="button" class="choice-btn" data-choice-val="tall">Tall / Growing (173+ cm / 133+ Junior)</button>
+                  <button type="button" class="choice-btn" data-choice-val="petite" data-i18n="home.fHeightPetite">Petite / Small (100–157 cm)</button>
+                  <button type="button" class="choice-btn is-active" data-choice-val="standard" data-i18n="home.fHeightStd">Standard (158–172 cm)</button>
+                  <button type="button" class="choice-btn" data-choice-val="tall" data-i18n="home.fHeightTall">Tall / Growing (173+ cm / 133+ Junior)</button>
                 </div>
               </div>
 
               <div class="finder-step">
-                <span class="finder-label">3. Starting Goal</span>
+                <span class="finder-label" data-i18n="home.fStep3">3. Starting Goal</span>
                 <div class="choice-row" data-choice-group="goal">
-                  <button type="button" class="choice-btn is-active" data-choice-val="range">Driving Range &amp; Lessons</button>
-                  <button type="button" class="choice-btn" data-choice-val="course">PC Prep &amp; Course Rounds</button>
+                  <button type="button" class="choice-btn is-active" data-choice-val="range" data-i18n="home.fGoalRange">Driving Range &amp; Lessons</button>
+                  <button type="button" class="choice-btn" data-choice-val="course" data-i18n="home.fGoalCourse">PC Prep &amp; Course Rounds</button>
                 </div>
               </div>
             </div>
 
             <div class="finder-result">
-              <span class="badge">Recommended Setup</span>
+              <span class="badge" data-i18n="home.fRecBadge">Recommended Setup</span>
               <h3 data-finder-title style="margin-top: 0.65rem;">Ladies 6-Club Starter Half-Set (Best First Setup)</h3>
               <p data-finder-summary class="muted"></p>
               <ul data-finder-bullets></ul>
               <div class="btn-group">
-                <a class="btn btn--primary btn--sm" data-finder-guide href="gear-and-fit.html">View Fit &amp; Club Guide</a>
-                <a class="btn btn--secondary btn--sm" data-finder-email href="mailto:myfirstgolf@outlook.com">Email Us Questions</a>
+                <a class="btn btn--primary btn--sm" data-finder-guide href="gear-and-fit.html" data-i18n="home.fGuideBtn">View Fit &amp; Club Guide</a>
+                <a class="btn btn--secondary btn--sm" data-finder-email href="mailto:myfirstgolf@outlook.com" data-i18n="home.fEmailBtn">Email Us Questions</a>
               </div>
             </div>
           </div>
@@ -198,9 +202,9 @@
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Play Near You</span>
-          <h2>Popular Public &amp; Beginner Courses: SG, JB, KL &amp; Batam</h2>
-          <p class="lead">From first driving range bays in Singapore to affordable weekend rounds across Johor Bahru, Kuala Lumpur, and Batam.</p>
+          <span class="eyebrow" data-i18n="home.mapEyebrow">Play Near You</span>
+          <h2 data-i18n="home.mapH2">Popular Public &amp; Beginner Courses: SG, JB, KL &amp; Batam</h2>
+          <p class="lead" data-i18n="home.mapLead">From first driving range bays in Singapore to affordable weekend rounds across Johor Bahru, Kuala Lumpur, and Batam.</p>
         </div>
         <div class="grid grid--2" style="align-items: center;">
           <div>
@@ -208,16 +212,16 @@
           </div>
           <div class="grid" style="gap: 1rem;">
             <div class="card">
-              <h4>Singapore Public Ranges &amp; 9-Hole Executive</h4>
-              <p class="muted">Start at walk-in ranges like Bukit Batok, Warren, or Orchid, then step onto Mandai Executive's 9-hole layout.</p>
+              <h4 data-i18n="home.mapCard1H4">Singapore Public Ranges &amp; 9-Hole Executive</h4>
+              <p class="muted" data-i18n="home.mapCard1P">Start at walk-in ranges like Bukit Batok, Warren, or Orchid, then step onto Mandai Executive's 9-hole layout.</p>
             </div>
             <div class="card">
-              <h4>JB, KL &amp; Batam Weekend Getaways</h4>
-              <p class="muted">Enjoy caddie-assisted resorts in Batam (Palm Springs, Southlinks), night golf in JB (Ponderosa), or value public rounds in KL (Kinrara, KGPA).</p>
+              <h4 data-i18n="home.mapCard2H4">JB, KL &amp; Batam Weekend Getaways</h4>
+              <p class="muted" data-i18n="home.mapCard2P">Enjoy caddie-assisted resorts in Batam (Palm Springs, Southlinks), night golf in JB (Ponderosa), or value public rounds in KL (Kinrara, KGPA).</p>
             </div>
             <div class="btn-group">
-              <a class="btn btn--primary" href="courses.html">Explore All 16 Courses &amp; Ranges</a>
-              <a class="btn btn--secondary" href="etiquette-rules.html">Learn PC &amp; Etiquette</a>
+              <a class="btn btn--primary" href="courses.html" data-i18n="home.mapBtn1">Explore All 16 Courses &amp; Ranges</a>
+              <a class="btn btn--secondary" href="etiquette-rules.html" data-i18n="home.mapBtn2">Learn PC &amp; Etiquette</a>
             </div>
           </div>
         </div>
@@ -227,37 +231,37 @@
     <section class="section section--alt">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Beginner Myths Busted</span>
-          <h2>Common Questions Before Day One</h2>
+          <span class="eyebrow" data-i18n="home.faqEyebrow">Beginner Myths Busted</span>
+          <h2 data-i18n="home.faqH2">Common Questions Before Day One</h2>
         </div>
         <details class="faq-item" open>
-          <summary>Do I need to buy a full 14-club bag before my first driving range visit?</summary>
-          <p>No! For your very first visit, rent a single 7-iron at the driving range counter. Once you enjoy hitting balls, a 5-to-6 club starter half-set covers 95% of shots without weighing you down.</p>
+          <summary data-i18n="home.faq1q">Do I need to buy a full 14-club bag before my first driving range visit?</summary>
+          <p data-i18n="home.faq1a">No! For your very first visit, rent a single 7-iron at the driving range counter. Once you enjoy hitting balls, a 5-to-6 club starter half-set covers 95% of shots without weighing you down.</p>
         </details>
         <details class="faq-item">
-          <summary>Why do women golfers usually benefit from Ladies (L) flex graphite clubs?</summary>
-          <p>Steel shafts and regular men's clubs are heavier and stiffer, forcing new players to swing too hard. Lightweight graphite L-flex shafts bend naturally with smoother swings, helping launch the ball higher and straighter.</p>
+          <summary data-i18n="home.faq2q">Why do women golfers usually benefit from Ladies (L) flex graphite clubs?</summary>
+          <p data-i18n="home.faq2a">Steel shafts and regular men's clubs are heavier and stiffer, forcing new players to swing too hard. Lightweight graphite L-flex shafts bend naturally with smoother swings, helping launch the ball higher and straighter.</p>
         </details>
         <details class="faq-item">
-          <summary>Can I cut down old adult golf clubs for my child?</summary>
-          <p>We strongly advise against it. Cutting down an adult shaft makes it extra stiff and leaves the clubhead far too heavy for a child's wrists. Height-matched junior sets are safer, lighter, and build proper swing mechanics.</p>
+          <summary data-i18n="home.faq3q">Can I cut down old adult golf clubs for my child?</summary>
+          <p data-i18n="home.faq3a">We strongly advise against it. Cutting down an adult shaft makes it extra stiff and leaves the clubhead far too heavy for a child's wrists. Height-matched junior sets are safer, lighter, and build proper swing mechanics.</p>
         </details>
         <details class="faq-item">
-          <summary>What is a Proficiency Certificate (PC) in Singapore and Malaysia?</summary>
-          <p>A PC is a short practical &amp; rules assessment showing you understand pace of play, safety, and basic ball-striking before playing full 18-hole championship courses—though public driving ranges and many resort/executive courses welcome beginners right away.</p>
+          <summary data-i18n="home.faq4q">What is a Proficiency Certificate (PC) in Singapore and Malaysia?</summary>
+          <p data-i18n="home.faq4a">A PC is a short practical &amp; rules assessment showing you understand pace of play, safety, and basic ball-striking before playing full 18-hole championship courses—though public driving ranges and many resort/executive courses welcome beginners right away.</p>
         </details>
       </div>
     </section>
 
     <section class="section section--dark">
       <div class="container" style="display: grid; gap: 1.5rem; justify-items: start;">
-        <span class="eyebrow" style="color: #f6eed9;">Questions or Feedback?</span>
-        <h2>Start Learning Today—Or Email Us Anytime</h2>
-        <p class="lead">Have a question about getting started in Singapore or Malaysia, sizing clubs for ladies or juniors, or picking your first range? Reach us at <a href="mailto:myfirstgolf@outlook.com" style="color: #f6eed9; font-weight: 700;">myfirstgolf@outlook.com</a>.</p>
+        <span class="eyebrow" style="color: #f6eed9;" data-i18n="home.darkEyebrow">Questions or Feedback?</span>
+        <h2 data-i18n="home.darkH2">Start Learning Today—Or Email Us Anytime</h2>
+        <p class="lead" data-i18n="home.darkLead">Have a question about getting started in Singapore or Malaysia, sizing clubs for ladies or juniors, or picking your first range? Reach us at myfirstgolf@outlook.com.</p>
         <form class="lead-form" data-lead-form>
           <label class="skip-link" for="home-email">Email address</label>
-          <input id="home-email" class="input" type="email" required placeholder="you@example.com" style="color: #1b241f;">
-          <button type="submit" class="btn btn--accent">Send Me the Guide</button>
+          <input id="home-email" class="input" type="email" required placeholder="you@example.com" data-i18n-placeholder="home.darkPlaceholder" style="color: #1b241f;">
+          <button type="submit" class="btn btn--accent" data-i18n="home.darkBtn">Send Me the Guide</button>
         </form>
         <div class="status-msg" data-lead-status aria-live="polite"></div>
       </div>
@@ -269,35 +273,35 @@
       <div class="footer-grid">
         <div>
           <div class="footer-title">MyFirstGolf</div>
-          <p style="font-size: 0.92rem;">Friendly golf education and starter fitting guidance for beginners, lady golfers, and juniors across Singapore &amp; Malaysia.</p>
+          <p style="font-size: 0.92rem;" data-i18n="footer.desc">Friendly golf education and starter fitting guidance for beginners, lady golfers, and juniors across Singapore &amp; Malaysia.</p>
         </div>
         <div>
-          <div class="footer-title">Learn</div>
+          <div class="footer-title" data-i18n="footer.learn">Learn</div>
           <ul class="footer-list">
-            <li><a href="start-here.html">First Range Day &amp; 4-Week Plan</a></li>
-            <li><a href="fundamentals.html">Swing, Short Game &amp; Warm-Up</a></li>
-            <li><a href="etiquette-rules.html">Etiquette, PC &amp; Glossary</a></li>
+            <li><a href="start-here.html" data-i18n="footer.learn1">First Range Day &amp; 4-Week Plan</a></li>
+            <li><a href="fundamentals.html" data-i18n="footer.learn2">Swing, Short Game &amp; Warm-Up</a></li>
+            <li><a href="etiquette-rules.html" data-i18n="footer.learn3">Etiquette, PC &amp; Glossary</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-title">Gear &amp; Sizing</div>
+          <div class="footer-title" data-i18n="footer.gear">Gear &amp; Sizing</div>
           <ul class="footer-list">
-            <li><a href="gear-and-fit.html">Lady &amp; Adult Fit Guide</a></li>
-            <li><a href="gear-and-fit.html#club-explorer">Club &amp; Distance Explorer</a></li>
-            <li><a href="juniors-and-parents.html">Junior Height Calculator</a></li>
+            <li><a href="gear-and-fit.html" data-i18n="footer.gear1">Lady &amp; Adult Fit Guide</a></li>
+            <li><a href="gear-and-fit.html#club-explorer" data-i18n="footer.gear2">Club &amp; Distance Explorer</a></li>
+            <li><a href="juniors-and-parents.html" data-i18n="footer.gear3">Junior Height Calculator</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-title">Play &amp; Contact</div>
+          <div class="footer-title" data-i18n="footer.play">Play &amp; Contact</div>
           <ul class="footer-list">
-            <li><a href="courses.html">Courses: SG · JB · KL · Batam</a></li>
+            <li><a href="courses.html" data-i18n="footer.play1">Courses: SG · JB · KL · Batam</a></li>
             <li><a href="mailto:myfirstgolf@outlook.com">myfirstgolf@outlook.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 MyFirstGolf (myfirstgolf.com). Built for new golfers in Singapore &amp; Malaysia.</span>
-        <span>Hosted via GitHub Pages (TerenceSG)</span>
+        <span data-i18n="footer.copy">© 2026 MyFirstGolf (myfirstgolf.com). Built for new golfers in Singapore &amp; Malaysia.</span>
+        <span data-i18n="footer.host">Hosted via GitHub Pages (TerenceSG)</span>
       </div>
     </div>
   </footer>

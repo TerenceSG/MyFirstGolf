@@ -1,5 +1,5 @@
 import { PRACTICE_WEEKS } from "../data/golf-data.js";
-import { getChecklistState, setChecklistState } from "../utils/storage.js";
+import { getChecklistState, setChecklistState, getLang } from "../utils/storage.js";
 
 const checklistRoot = document.querySelector("[data-range-checklist]");
 if (checklistRoot) {
@@ -10,6 +10,7 @@ if (checklistRoot) {
   const printBtn = checklistRoot.querySelector("[data-checklist-print]");
 
   function syncUI() {
+    const zh = getLang() === "zh";
     const state = getChecklistState();
     let checkedCount = 0;
 
@@ -23,7 +24,9 @@ if (checklistRoot) {
     const pct = Math.round((checkedCount / checkboxes.length) * 100);
     if (progressFill) progressFill.style.width = `${pct}%`;
     if (progressText) {
-      progressText.textContent = `${checkedCount} of ${checkboxes.length} ready (${pct}%)`;
+      progressText.textContent = zh
+        ? `已准备 ${checkedCount} / ${checkboxes.length} 项 (${pct}%)`
+        : `${checkedCount} of ${checkboxes.length} ready (${pct}%)`;
     }
   }
 
@@ -45,6 +48,7 @@ if (checklistRoot) {
     window.print();
   });
 
+  window.addEventListener("mfg:langchange", syncUI);
   syncUI();
 }
 
@@ -55,6 +59,7 @@ if (practiceRoot) {
   const panelEl = practiceRoot.querySelector("[data-week-panel]");
 
   function renderWeek() {
+    const zh = getLang() === "zh";
     const data = PRACTICE_WEEKS.find((w) => w.week === activeWeek) || PRACTICE_WEEKS[0];
     tabBtns.forEach((btn) => {
       const w = Number(btn.getAttribute("data-week-btn"));
@@ -63,10 +68,12 @@ if (practiceRoot) {
     });
 
     panelEl.innerHTML = `
-      <h4>${data.title}</h4>
-      <p class="lead" style="font-size: 1rem;"><strong>Session Goal:</strong> ${data.goal}</p>
+      <h4>${zh ? data.titleZh : data.title}</h4>
+      <p class="lead" style="font-size: 1rem;"><strong>${
+        zh ? "本周目标：" : "Session Goal:"
+      }</strong> ${zh ? data.goalZh : data.goal}</p>
       <ul>
-        ${data.drills.map((d) => `<li>${d}</li>`).join("")}
+        ${(zh ? data.drillsZh : data.drills).map((d) => `<li>${d}</li>`).join("")}
       </ul>
     `;
   }
@@ -78,5 +85,6 @@ if (practiceRoot) {
     });
   });
 
+  window.addEventListener("mfg:langchange", renderWeek);
   renderWeek();
 }

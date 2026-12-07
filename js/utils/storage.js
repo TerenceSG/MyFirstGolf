@@ -32,6 +32,27 @@ export function setUnit(unit) {
   return normalized;
 }
 
+export function getLang() {
+  try {
+    const param = new URLSearchParams(window.location.search).get("lang");
+    if (param === "zh" || param === "en") {
+      safeSet("mfg_lang", param);
+      return param;
+    }
+  } catch {
+    // Ignore URLSearchParams errors
+  }
+  const saved = safeGet("mfg_lang", "en");
+  return saved === "zh" ? "zh" : "en";
+}
+
+export function setLang(lang) {
+  const normalized = lang === "zh" ? "zh" : "en";
+  safeSet("mfg_lang", normalized);
+  window.dispatchEvent(new CustomEvent("mfg:langchange", { detail: { lang: normalized } }));
+  return normalized;
+}
+
 export function getChecklistState() {
   return safeGet("mfg_range_checklist", {});
 }

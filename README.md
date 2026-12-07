@@ -2,7 +2,10 @@
 
 A zero-build static educational website built for **adult beginners**, **lady golfers**, and **junior golfers & parents** across **Singapore and Malaysia**, plus a regional public & beginner-friendly golf course directory covering **Singapore, Johor Bahru, Kuala Lumpur, and Batam**.
 
-## Site Structure (Phase 1 Launch)
+## Site Structure (Phase 1 Launch · Bilingual EN / 中文)
+
+- Instant **English / Simplified Chinese (`EN` / `中文`)** language toggle persisted across all 7 pages via `localStorage` (`js/data/i18n.js` + `js/components/navigation.js`)
+- Instant **Meters / Yards (`m` / `yds`)** toggle across club distances
 
 - `index.html` — Home, audience pathways, interactive Starter Setup Finder, and beginner roadmap
 - `start-here.html` — First driving range day guide (SG/MY), interactive range checklist (`localStorage` + printable), and 4-week practice plan

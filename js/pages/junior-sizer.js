@@ -1,5 +1,5 @@
 import { JUNIOR_SIZING } from "../data/golf-data.js";
-import { buildMailtoUrl } from "../utils/storage.js";
+import { buildMailtoUrl, getLang } from "../utils/storage.js";
 
 const sizerRoot = document.querySelector("[data-junior-sizer]");
 if (sizerRoot) {
@@ -15,6 +15,7 @@ if (sizerRoot) {
   const emailBtn = sizerRoot.querySelector("[data-sizer-email]");
 
   function render() {
+    const zh = getLang() === "zh";
     const cm = Number(heightRange.value);
     const feet = Math.floor(cm / 30.48);
     const inches = Math.round((cm / 2.54) % 12);
@@ -24,22 +25,25 @@ if (sizerRoot) {
       JUNIOR_SIZING.find((tier) => cm >= tier.minCm && cm <= tier.maxCm) ||
       JUNIOR_SIZING[JUNIOR_SIZING.length - 1];
 
-    tierEl.textContent = match.tierName;
-    ageEl.textContent = match.ageLabel;
-    clubsEl.textContent = match.recommendedClubs;
-    loftEl.textContent = match.driverLoft;
+    tierEl.textContent = zh ? match.tierNameZh : match.tierName;
+    ageEl.textContent = zh ? match.ageLabelZh : match.ageLabel;
+    clubsEl.textContent = zh ? match.recommendedClubsZh : match.recommendedClubs;
+    loftEl.textContent = zh ? match.driverLoftZh : match.driverLoft;
     putterEl.textContent = match.putterLength;
-    if (shaftEl) shaftEl.textContent = match.shaftSpec;
-    tipEl.textContent = match.safetyTip;
+    if (shaftEl) shaftEl.textContent = zh ? match.shaftSpecZh : match.shaftSpec;
+    tipEl.textContent = zh ? match.safetyTipZh : match.safetyTip;
 
     if (emailBtn) {
       emailBtn.href = buildMailtoUrl(
         `Junior Sizing Query (${cm} cm · ${match.tierName})`,
-        `Hi MyFirstGolf,\n\nI'm looking for beginner junior guidance for height ${cm} cm (${match.tierName} — ${match.recommendedClubs}).\n\nPlease advise!`
+        zh
+          ? `您好 MyFirstGolf，\n\n孩子目前身高 ${cm} cm，在网站测得推荐级别为「${match.tierNameZh}（${match.recommendedClubsZh}）」，想进一步咨询青少年选杆建议。\n\n谢谢！`
+          : `Hi MyFirstGolf,\n\nI'm looking for beginner junior guidance for height ${cm} cm (${match.tierName} — ${match.recommendedClubs}).\n\nPlease advise!`
       );
     }
   }
 
   heightRange.addEventListener("input", render);
+  window.addEventListener("mfg:langchange", render);
   render();
 }

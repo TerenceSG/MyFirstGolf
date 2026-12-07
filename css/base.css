@@ -309,6 +309,12 @@ p {
   }
 }
 
+@media (max-width: 640px) {
+  .header-actions .header-email-btn {
+    display: none;
+  }
+}
+
 @media (max-width: 520px) {
   .container {
     padding-inline: 0.9rem;
@@ -334,14 +340,8 @@ p {
   }
 
   .unit-toggle button {
-    padding: 0.22rem 0.48rem;
+    padding: 0.22rem 0.45rem;
     font-size: 0.72rem;
-  }
-
-  .header-actions .btn--sm {
-    padding: 0.38rem 0.65rem;
-    font-size: 0.78rem;
-    white-space: nowrap;
   }
 
   .nav-toggle {

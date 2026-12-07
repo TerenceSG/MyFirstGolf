@@ -1,4 +1,5 @@
 import { COURSES } from "../data/golf-data.js";
+import { getLang } from "../utils/storage.js";
 
 const coursesRoot = document.querySelector("[data-courses-app]");
 if (coursesRoot) {
@@ -18,15 +19,21 @@ if (coursesRoot) {
   };
 
   function render() {
+    const zh = getLang() === "zh";
     const q = searchQuery.trim().toLowerCase();
     const filtered = COURSES.filter((course) => {
       const regionMatch = activeRegion === "All" || course.region === activeRegion;
-      const textMatch =
-        !q ||
-        course.name.toLowerCase().includes(q) ||
-        course.location.toLowerCase().includes(q) ||
-        course.type.toLowerCase().includes(q) ||
-        course.highlights.some((h) => h.toLowerCase().includes(q));
+      const haystacks = [
+        course.name,
+        course.nameZh,
+        course.location,
+        course.locationZh,
+        course.type,
+        course.typeZh,
+        ...course.highlights,
+        ...course.highlightsZh
+      ];
+      const textMatch = !q || haystacks.some((item) => item.toLowerCase().includes(q));
       return regionMatch && textMatch;
     });
 
@@ -35,11 +42,17 @@ if (coursesRoot) {
     });
 
     if (countEl) {
-      countEl.textContent = `Showing ${filtered.length} venue${filtered.length === 1 ? "" : "s"}`;
+      countEl.textContent = zh
+        ? `当前显示 ${filtered.length} 个场地`
+        : `Showing ${filtered.length} venue${filtered.length === 1 ? "" : "s"}`;
     }
 
     if (!filtered.length) {
-      gridEl.innerHTML = `<div class="callout"><p>No matching courses or ranges found. Try clearing your search or selecting <strong>All Regions</strong>.</p></div>`;
+      gridEl.innerHTML = `<div class="callout"><p>${
+        zh
+          ? "未找到匹配的球场或练习场。请清除搜索词或点击<strong>全部地区</strong>。"
+          : "No matching courses or ranges found. Try clearing your search or selecting <strong>All Regions</strong>."
+      }</p></div>`;
       return;
     }
 
@@ -48,17 +61,27 @@ if (coursesRoot) {
         (course) => `
       <article class="course-card">
         <div class="product-card__meta">
-          <span class="badge ${regionBadgeClass[course.region] || ""}">${course.region}</span>
-          <span class="tag">${course.type}</span>
+          <span class="badge ${regionBadgeClass[course.region] || ""}">${
+          zh ? course.regionZh : course.region
+        }</span>
+          <span class="tag">${zh ? course.typeZh : course.type}</span>
         </div>
-        <h4>${course.name}</h4>
-        <p class="muted"><strong>Area:</strong> ${course.location}</p>
-        <p><strong>Why Beginners Like It:</strong> ${course.beginnerLevel}</p>
+        <h4>${zh ? course.nameZh : course.name}</h4>
+        <p class="muted"><strong>${zh ? "地点：" : "Area:"}</strong> ${
+          zh ? course.locationZh : course.location
+        }</p>
+        <p><strong>${zh ? "新手推荐理由：" : "Why Beginners Like It:"}</strong> ${
+          zh ? course.beginnerLevelZh : course.beginnerLevel
+        }</p>
         <ul class="product-card__specs">
-          ${course.highlights.map((h) => `<li>• ${h}</li>`).join("")}
+          ${(zh ? course.highlightsZh : course.highlights)
+            .map((h) => `<li>• ${h}</li>`)
+            .join("")}
         </ul>
         <div class="callout callout--warm" style="padding: 0.75rem 1rem; margin-top: auto;">
-          <small><strong>Entry / PC Note:</strong> ${course.pcNote}</small>
+          <small><strong>${zh ? "入场与 PC 提示：" : "Entry / PC Note:"}</strong> ${
+          zh ? course.pcNoteZh : course.pcNote
+        }</small>
         </div>
       </article>
     `
@@ -80,5 +103,6 @@ if (coursesRoot) {
     });
   }
 
+  window.addEventListener("mfg:langchange", render);
   render();
 }

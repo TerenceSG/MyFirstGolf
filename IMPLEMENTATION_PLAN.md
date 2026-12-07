@@ -26,6 +26,7 @@ flowchart TD
 ## Phased Rollout Decisions
 
 ### Phase 1 — Educational Launch & Regional Directory (Current Live Scope)
+- **Bilingual English / Simplified Chinese (`EN` / `中文`)**: Header pill switcher persists language choice (`localStorage` + `?lang=en|zh` support) across all 7 pages, translating static UI copy, Setup Finder, Club Explorer, Junior Height Sizer, 16 SG/JB/KL/Batam courses, Range Checklist, 4-Week Plan, and 30-term Golf Glossary.
 - **No product catalog or shopping bag yet**: Product pages and bag/cart UI are intentionally deferred until product SKUs, specs, and pricing are finalized.
 - **Email-only contact**: All inquiries, kit advice requests, and footer/header links route cleanly to **`myfirstgolf@outlook.com`** (WhatsApp contact removed).
 - **7 Core Pages**:

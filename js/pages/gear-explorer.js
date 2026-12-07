@@ -1,5 +1,5 @@
 import { CLUBS } from "../data/golf-data.js";
-import { getUnit } from "../utils/storage.js";
+import { getUnit, getLang } from "../utils/storage.js";
 
 const explorerRoot = document.querySelector("[data-club-explorer]");
 if (explorerRoot) {
@@ -9,6 +9,7 @@ if (explorerRoot) {
 
   function render() {
     const unit = getUnit();
+    const zh = getLang() === "zh";
     const list =
       activeCat === "All"
         ? CLUBS
@@ -19,26 +20,41 @@ if (explorerRoot) {
     });
 
     gridEl.innerHTML = list
-      .map(
-        (club) => `
+      .map((club) => {
+        const range =
+          unit === "yards"
+            ? zh && club.yardsRangeZh
+              ? club.yardsRangeZh
+              : club.yardsRange
+            : zh && club.metersRangeZh
+            ? club.metersRangeZh
+            : club.metersRange;
+
+        const badgeText = club.starterEssential
+          ? zh
+            ? "半套入门必选"
+            : "Starter Half-Set Pick"
+          : zh
+          ? club.categoryZh
+          : club.category;
+
+        return `
       <article class="card">
         <div class="product-card__meta">
           <span class="badge ${club.starterEssential ? "badge--gold" : ""}">
-            ${club.starterEssential ? "Starter Half-Set Pick" : club.category}
+            ${badgeText}
           </span>
-          <span class="muted">Loft: <strong>${club.loft}</strong></span>
+          <span class="muted">${zh ? "倾角" : "Loft"}: <strong>${club.loft}</strong></span>
         </div>
-        <h4>${club.name}</h4>
-        <p><strong>Typical Ladies / Beginner Carry:</strong> ${
-          unit === "yards" ? club.yardsRange : club.metersRange
-        }</p>
-        <p class="muted">${club.tip}</p>
+        <h4>${zh ? club.nameZh : club.name}</h4>
+        <p><strong>${zh ? "女士/新手常见飞行距离：" : "Typical Ladies / Beginner Carry:"}</strong> ${range}</p>
+        <p class="muted">${zh ? club.tipZh : club.tip}</p>
         <div class="card__footer">
-          <span class="tag">Ease of Hit: ${club.difficulty}</span>
+          <span class="tag">${zh ? "上手难度：" : "Ease of Hit: "}${zh ? club.difficultyZh : club.difficulty}</span>
         </div>
       </article>
-    `
-      )
+    `;
+      })
       .join("");
   }
 
@@ -50,5 +66,6 @@ if (explorerRoot) {
   });
 
   window.addEventListener("mfg:unitchange", render);
+  window.addEventListener("mfg:langchange", render);
   render();
 }

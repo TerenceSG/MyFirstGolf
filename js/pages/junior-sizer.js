@@ -1,5 +1,5 @@
 import { JUNIOR_SIZING } from "../data/golf-data.js";
-import { buildMailtoUrl, getLang } from "../utils/storage.js";
+import { buildMailtoUrl, getLang, trackEvent } from "../utils/storage.js";
 
 const sizerRoot = document.querySelector("[data-junior-sizer]");
 if (sizerRoot) {
@@ -44,6 +44,13 @@ if (sizerRoot) {
   }
 
   heightRange.addEventListener("input", render);
+  heightRange.addEventListener("change", () => {
+    const cm = Number(heightRange.value);
+    const match =
+      JUNIOR_SIZING.find((tier) => cm >= tier.minCm && cm <= tier.maxCm) ||
+      JUNIOR_SIZING[JUNIOR_SIZING.length - 1];
+    trackEvent("mfg_junior_height_change", { height_cm: cm, tier: match.tierName });
+  });
   window.addEventListener("mfg:langchange", render);
   render();
 }

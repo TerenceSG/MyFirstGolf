@@ -1,4 +1,4 @@
-import { buildMailtoUrl, getLang } from "../utils/storage.js";
+import { buildMailtoUrl, getLang, trackEvent } from "../utils/storage.js";
 
 const finderRoot = document.querySelector("[data-kit-finder]");
 if (finderRoot) {
@@ -204,6 +204,7 @@ if (finderRoot) {
         group.querySelectorAll("[data-choice-val]").forEach((b) => {
           b.classList.toggle("is-active", b === btn);
         });
+        trackEvent("mfg_kit_finder_select", { ...state });
         render();
       });
     });

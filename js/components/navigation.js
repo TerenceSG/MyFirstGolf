@@ -1,11 +1,12 @@
 import { TRANSLATIONS } from "../data/i18n.js";
-import { getUnit, setUnit, getLang, setLang } from "../utils/storage.js";
+import { getUnit, setUnit, getLang, setLang, trackEvent } from "../utils/storage.js";
 
 export function initSiteShell() {
   initMobileNav();
   initUnitToggles();
   initLangToggles();
   initLeadForms();
+  initEmailTracking();
   applyTranslations(getLang());
 }
 
@@ -37,6 +38,7 @@ function initUnitToggles() {
     btn.addEventListener("click", () => {
       const next = setUnit(btn.getAttribute("data-unit-btn"));
       applyActiveState(next);
+      trackEvent("mfg_unit_toggle", { unit: next });
     });
   });
 
@@ -63,6 +65,7 @@ function initLangToggles() {
       const next = setLang(btn.getAttribute("data-lang-btn"));
       applyActiveState(next);
       applyTranslations(next);
+      trackEvent("mfg_lang_toggle", { lang: next });
     });
   });
 
@@ -113,8 +116,17 @@ function initLeadForms() {
             : `Thanks! Your Singapore & Malaysia Beginner Range Guide request for ${email} is noted. For any questions, email us anytime at myfirstgolf@outlook.com.`;
         status.style.color = "#faf8f3";
       }
+      trackEvent("mfg_guide_signup", { page_path: window.location.pathname });
       input.value = "";
     });
+  });
+}
+
+function initEmailTracking() {
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="mailto:"]');
+    if (!link) return;
+    trackEvent("mfg_email_click", { page_path: window.location.pathname });
   });
 }
 

@@ -64,3 +64,12 @@ export function setChecklistState(state) {
 export function buildMailtoUrl(subject, body) {
   return `mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
+
+export function trackEvent(eventName, params = {}) {
+  try {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: eventName, ...params });
+  } catch {
+    // Ignore tracking errors
+  }
+}

@@ -1,5 +1,5 @@
 import { COURSES } from "../data/golf-data.js";
-import { getLang } from "../utils/storage.js";
+import { getLang, trackEvent } from "../utils/storage.js";
 
 const coursesRoot = document.querySelector("[data-courses-app]");
 if (coursesRoot) {
@@ -105,17 +105,33 @@ if (coursesRoot) {
         </div>
         <div class="course-card__actions">
           <span class="muted" style="font-size: 0.82rem;">${getDomainLabel(course.website)}</span>
-          <a class="btn btn--primary btn--sm" href="${course.website}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>
+          <a class="btn btn--primary btn--sm" data-course-link="${course.id}" href="${course.website}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>
         </div>
       </article>
     `;
       })
       .join("");
+
+    gridEl.querySelectorAll("[data-course-link]").forEach((link) => {
+      link.addEventListener("click", () => {
+        const courseId = link.getAttribute("data-course-link");
+        const courseObj = COURSES.find((c) => c.id === courseId);
+        if (courseObj) {
+          trackEvent("mfg_course_outbound_click", {
+            course_id: courseObj.id,
+            course_name: courseObj.name,
+            region: courseObj.region,
+            website: courseObj.website
+          });
+        }
+      });
+    });
   }
 
   regionBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       activeRegion = btn.getAttribute("data-region-btn");
+      trackEvent("mfg_course_filter", { region: activeRegion });
       render();
     });
   });
